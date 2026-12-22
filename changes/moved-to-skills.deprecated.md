@@ -1,0 +1,1 @@
+- decision-log と change-history の正本を [MichinaoShimizu/skills](https://github.com/MichinaoShimizu/skills) に移した。いま入っているものはそのまま動くが、このリポジトリからは新しい変更を届けない
