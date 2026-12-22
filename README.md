@@ -1,5 +1,7 @@
 # decision-continuity
 
+> **正本は [MichinaoShimizu/skills](https://github.com/MichinaoShimizu/skills) に移った。** decision-log と change-history の修正・追加はそちらで行い、ここは v0.14 系で更新を止める。いま入っているものはそのまま動くが、新しい変更は届かない。新しく入れるなら [skills の README](https://github.com/MichinaoShimizu/skills#readme) の手順を使う。
+
 コードのリポジトリの履歴から、いつ・何が変わったか（change-history）と、なぜか・何が分かっていないか（decision-log）を起こす。Claude Code と Kiro で動く。
 
 ## Claude Code

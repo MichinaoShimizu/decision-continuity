@@ -2,6 +2,8 @@
 
 Claude Code と Kiro のスキル（`skills/`）とサブエージェント（`agents/`）を配るリポジトリ。
 
+スキルとサブエージェントの正本は `MichinaoShimizu/skills`。ここでは直さず、そちらを直す（DL-28）。
+
 ## 確かめるコマンド
 
 - テスト：`python3 -m unittest discover -s tests`
